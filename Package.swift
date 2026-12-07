@@ -5,7 +5,7 @@ import PackageDescription
 let package = Package(
     name: "APSSPMediationAdForus",
     platforms: [
-        .iOS(.v13)
+        .iOS(.v15)
     ],
     products: [
         .library(name: "APSSPMediationAdForus", targets: ["APSSPMediationAdForus"]),
